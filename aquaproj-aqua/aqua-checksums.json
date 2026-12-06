@@ -136,6 +136,26 @@
       "algorithm": "sha256"
     },
     {
+      "id": "github_release/github.com/go-task/task/v3.55.0/task_darwin_amd64.tar.gz",
+      "checksum": "C52B69CDDB55A495197A70926EC39C115FBEDA60C018FAFA50F14F931BAB7088",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.55.0/task_darwin_arm64.tar.gz",
+      "checksum": "D6629CDFDA5A490E4290E8CBA9641C12FE50C7A821689462FC76A1B83ADE4C82",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.55.0/task_linux_amd64.tar.gz",
+      "checksum": "82ED42072D958476EE5DA1619366BCC6BFF06CC567EB1403E83BE3B03A21DD03",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "github_release/github.com/go-task/task/v3.55.0/task_linux_arm64.tar.gz",
+      "checksum": "6DADCFE592C04B1AC4CBB3175CF4388A61E01359CE699164A2DDF441A50D36DB",
+      "algorithm": "sha256"
+    },
+    {
       "id": "github_release/github.com/herdrdev/herdr/v0.9.5/herdr-linux-aarch64",
       "checksum": "17D7536F2DA50859523680EF279DFFCAC8E4A235F4E46FE8DA6C2EC44141897C",
       "algorithm": "sha256"
