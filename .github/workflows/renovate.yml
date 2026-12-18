@@ -50,15 +50,16 @@ jobs:
       - name: Install pinned aqua
         run: |
           set -euo pipefail
-          # scripts/init.sh pins aqua v2.65.2. GitHub-hosted ubuntu is linux/amd64.
-          # Hash is the v2.65.2 aqua_linux_amd64.tar.gz checksum. No aqua-installer.
+          # Same release as scripts/init.sh (`aqua-installer -v v2.66.1`).
+          # GitHub-hosted ubuntu is linux/amd64. The asset sha256 is the check.
+          # No aqua-installer.
           if [[ "$(uname -s)/$(uname -m)" != "Linux/x86_64" ]]; then
-            echo "pinned aqua v2.65.2 checksum is for Linux/x86_64; got $(uname -s)/$(uname -m)" >&2
+            echo "aqua linux/amd64 asset is for Linux/x86_64; got $(uname -s)/$(uname -m)" >&2
             exit 1
           fi
-          version=v2.65.2
+          version=v2.66.1
           asset=aqua_linux_amd64.tar.gz
-          expected=971abaccd16d0521fdb8e45990dba2aea17587f476aa075b621aeb972f52a61f
+          expected=1cd648c1835dcdfc60d935a169993f55551cfb948a0f5a442af5b51f2a28a8d1
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
           curl -fsSL -o "$tmp/$asset" \
@@ -66,7 +67,6 @@ jobs:
           echo "${expected}  ${asset}" | (cd "$tmp" && sha256sum -c -)
           tar -xzf "$tmp/$asset" -C "$tmp" aqua
           sudo install -m 0755 "$tmp/aqua" /usr/local/bin/aqua
-          test "$(aqua -v)" = "2.65.2"
 
       - name: Check aqua inside the Renovate image
         run: |
