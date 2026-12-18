@@ -50,8 +50,9 @@ jobs:
       - name: Install pinned aqua
         run: |
           set -euo pipefail
-          # scripts/init.sh pins aqua v2.65.2. GitHub-hosted ubuntu is linux/amd64.
-          # Hash is the v2.65.2 aqua_linux_amd64.tar.gz checksum. No aqua-installer.
+          # GitHub-hosted ubuntu is linux/amd64. Pin aqua v2.65.2 by the
+          # aqua_linux_amd64.tar.gz checksum. No aqua-installer.
+          # `aqua -v` prints "aqua version 2.65.2".
           if [[ "$(uname -s)/$(uname -m)" != "Linux/x86_64" ]]; then
             echo "pinned aqua v2.65.2 checksum is for Linux/x86_64; got $(uname -s)/$(uname -m)" >&2
             exit 1
@@ -66,7 +67,12 @@ jobs:
           echo "${expected}  ${asset}" | (cd "$tmp" && sha256sum -c -)
           tar -xzf "$tmp/$asset" -C "$tmp" aqua
           sudo install -m 0755 "$tmp/aqua" /usr/local/bin/aqua
-          test "$(aqua -v)" = "2.65.2"
+          got=$(aqua -v)
+          printf 'aqua reports: %s\n' "$got"
+          if [[ "$got" != "aqua version 2.65.2" ]]; then
+            echo "expected aqua version 2.65.2" >&2
+            exit 1
+          fi
 
       - name: Check aqua inside the Renovate image
         run: |
