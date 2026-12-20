@@ -14,31 +14,31 @@ checksum:
     - linux/arm64
 registries:
 - type: standard
-  ref: v4.587.0 # renovate: depName=aquaproj/aqua-registry
+  ref: v4.603.0 # renovate: depName=aquaproj/aqua-registry
 packages:
-- name: neovim/neovim@v0.12.6
+- name: neovim/neovim@v0.13.0
 - name: junegunn/fzf@v0.75.0
 - name: x-motemen/ghq@v1.12.0
-- name: cli/cli@v2.103.1
+- name: cli/cli@v2.107.0
 - name: BurntSushi/ripgrep@16.0.0
-- name: kubernetes/kubernetes/kubectl@v1.37.1
-- name: nodejs/node@v26.13.1
+- name: kubernetes/kubernetes/kubectl@v1.37.4
+- name: nodejs/node@v26.15.0
 - name: tree-sitter/tree-sitter@v0.27.2
-- name: hashicorp/terraform-ls@v0.39.0
+- name: hashicorp/terraform-ls@v0.39.1
 - name: LuaLS/lua-language-server@3.19.2
 - name: rust-lang/rust-analyzer@2026-10-19
-- name: mikefarah/yq@v4.54.1
+- name: mikefarah/yq@v4.55.1
 - name: go-task/task@v3.55.0
 - name: gitleaks/gitleaks@v8.30.1
 - name: herdrdev/herdr@v0.9.5
 # claude-code is not in this list. Auto-update follows autoUpdatesChannel in
 # claude/settings.json, so `aqua install -a` must not reinstall a pinned binary.
 # scripts/init.sh installs it once from claude.yaml when `claude` is missing.
-- name: pnpm/pnpm@v12.21.0
+- name: pnpm/pnpm@v12.29.0
 # go before gopls: gopls is type go_install and needs a Go toolchain.
 # Stay on the 1.26 line. 1.27 is not applied here.
-- name: golang/go@go1.27.4
-- name: golang.org/x/tools/gopls@v0.24.0
+- name: golang/go@go1.27.5
+- name: golang.org/x/tools/gopls@v0.25.0
 # Scripts call jq. Registry: pkgs/jqlang/jq (version_prefix jq-).
 - name: jqlang/jq@jq-1.8.2
 # Replaces the rustup curl|sh installer. Registry: pkgs/rust-lang/rustup.
