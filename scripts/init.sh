@@ -71,7 +71,7 @@ install_aqua_release() {
         set -euo pipefail
         trap 'rm -rf "$tmp"' EXIT
         curl -fsSL -o "$tmp/aqua-installer" \
-            "https://raw.githubusercontent.com/aquaproj/aqua-installer/v4.1.1/aqua-installer"
+            "https://raw.githubusercontent.com/aquaproj/aqua-installer/v4.2.1/aqua-installer"
         chmod +x "$tmp/aqua-installer"
         (
             cd "$tmp"
