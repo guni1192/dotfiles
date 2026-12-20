@@ -69,29 +69,13 @@ vim.lsp.config('terraformls', {
 
 **Fix in `nvim/lua/plugins.lua`:** pass `json` to `require('nvim-treesitter').install`, and keep `jsonc` only on the `FileType` autocmd that calls `vim.treesitter.start()`.
 
-## lazy.nvim: luarocks/hererocks ERROR when no plugin needs it
+## vim.pack: PackChanged hooks must be registered before vim.pack.add
 
-**Symptom (in `:checkhealth lazy`):**
+**Symptom:** `nvim-treesitter` parsers are missing after a fresh install or `:packupdate`, or `:TSUpdate` is not defined when the hook runs.
 
-```
-❌ ERROR {.../lazy-rocks/hererocks/bin/luarocks} not installed
-⚠️ WARNING {.../lazy-rocks/hererocks/bin/lua} version `5.1` not installed
-⚠️ WARNING Lazy won't be able to install plugins that require `luarocks`.
-```
+**Cause:** When `nvim-pack-lock.json` is present, the first `vim.pack` call installs every locked plugin. `PackChanged` with `kind=install` fires during that call. An autocmd registered after `vim.pack.add()` misses those events. `kind=install` also runs before the plugin is loaded, so `:TSUpdate` needs an explicit `:packadd`.
 
-**Cause:** lazy.nvim probes for hererocks-managed luarocks even if no plugin declares a rocks dependency.
-
-**Fix in `nvim/lua/plugins.lua`:** pass `rocks = { enabled = false }` as the second argument to `lazy.setup`:
-
-```lua
-lazy.setup({
-  -- plugin specs...
-}, {
-  rocks = { enabled = false },
-})
-```
-
-Only do this after confirming no installed plugin requires luarocks (`:checkhealth lazy` says "no plugins require luarocks, so you can ignore any warnings below" when safe).
+**Fix in `nvim/lua/plugins.lua`:** create the `PackChanged` autocmd first. For `nvim-treesitter`, if `kind` is `install` or `update` and the plugin is not yet active, call `vim.cmd.packadd("nvim-treesitter")`, then `vim.cmd("TSUpdate")`. Call `vim.pack.add()` after that autocmd.
 
 ## gopls: lsp.log bloated to hundreds of MB
 
