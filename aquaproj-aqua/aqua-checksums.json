@@ -21,23 +21,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-darwin-arm64.tar.gz",
-      "checksum": "79149584320A23BD5FCD5BC31F47A1975ACD8A4560A0E89036BB1016FA61687F",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-darwin-arm64.tar.gz",
+      "checksum": "989887857042EE424E0685F2C75CF0081E4E939A56FFCBAC4B4A393988066993",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-darwin-x64.tar.gz",
-      "checksum": "6F2174ECE5EC63BCD9D5B22B2C902445C1CD9045FAFE48C62602448EBF4C09CC",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-darwin-x64.tar.gz",
+      "checksum": "3072A274B6B912A3B5C683D908F54D25BE24B09DF89A2F4EEF39376766087BD4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-linux-arm64.tar.gz",
-      "checksum": "17B8E401A874440ADEB649E5024C364F2BB9D15156C74A40E56D1AE9A1B2E4F2",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-linux-arm64.tar.gz",
+      "checksum": "DAF2D6378FB77F33276918503E2BEF365C68F5B53961E0A6A66AE22657340E6D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-linux-x64.tar.gz",
-      "checksum": "93AD326B10F6C00911DD8C450FA098332DBD8F9F45D1052F5636A2D54479B947",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-linux-x64.tar.gz",
+      "checksum": "A43117EA088FF99C5B312E57C2D491D5FE4D31C9014550778D95AEE1E356A558",
       "algorithm": "sha256"
     },
     {
@@ -71,23 +71,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/cli/cli/v2.107.0/gh_2.107.0_linux_amd64.tar.gz",
-      "checksum": "3FF57EE1D323CF8CCB836F8FA4E59B9490AEC0EBF596478E90F2DDD796BBB270",
+      "id": "github_release/github.com/cli/cli/v2.108.0/gh_2.108.0_linux_amd64.tar.gz",
+      "checksum": "09E70FD99387E52BE0194131AAFBAC111D3404970CCC0A936F77654BBA5F691E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/cli/cli/v2.107.0/gh_2.107.0_linux_arm64.tar.gz",
-      "checksum": "2AA49071B5CC4665AE6F3AF7D513F874FA9A648DAF0AA4107F0630444FFBCA1F",
+      "id": "github_release/github.com/cli/cli/v2.108.0/gh_2.108.0_linux_arm64.tar.gz",
+      "checksum": "46BB1B078DC84CE817B6A14DC1EEB3E1D7C7E6C16F61A84B73ED8A2F4466DF02",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/cli/cli/v2.107.0/gh_2.107.0_macOS_amd64.zip",
-      "checksum": "FDAEB8BC75E2AF94EF5BEB57723C9D7521E546070479DFFA370F98DE95F006BE",
+      "id": "github_release/github.com/cli/cli/v2.108.0/gh_2.108.0_macOS_amd64.zip",
+      "checksum": "6CBEE34B495083414C5D24539741B1CD0628AC96F8EE1007CA205F1A4A3F50C4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/cli/cli/v2.107.0/gh_2.107.0_macOS_arm64.zip",
-      "checksum": "91E143FC21DF77EC3130B7E68711F71075DD6AAE330296F25FC8819A2F574FBE",
+      "id": "github_release/github.com/cli/cli/v2.108.0/gh_2.108.0_macOS_arm64.zip",
+      "checksum": "1D64E18A3B08C9C22109179B4C7E71EFEE59851AFDCF36A67F0DBEDBB77DC509",
       "algorithm": "sha256"
     },
     {
@@ -171,23 +171,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz",
-      "checksum": "8FA67FA874468B8E73ECAD2DF82CC110026F45D10605128AAAC6B191262D2844",
+      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz",
+      "checksum": "BD9BDA839B8C317845F3E1175CF061EC5C2DDF20A29211B3785A866538814BBA",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz",
-      "checksum": "1E76698EB481436E42119BEA6AA6E2BD9552FF090789D769C286E3C3A4E0DED6",
+      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz",
+      "checksum": "F081DC20C9F255B9AD1D4258F4B0CBB62A394783047202C0782F9C1497DE1B0A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz",
-      "checksum": "0D6640F83582D991CF429754BAAD64B07E3A4E439A6019670F4B91DA1314141C",
+      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz",
+      "checksum": "7EB7B8DB41CD3D996979CC816E79221613AA841AB895943B4156FCA44177D4A5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/junegunn/fzf/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz",
-      "checksum": "BD0717BADB6A5620387E014BB94209AAC4D9EAB6AB77B5348EABB0833AEB4D59",
+      "id": "github_release/github.com/junegunn/fzf/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz",
+      "checksum": "1C392676742A34BBADBFD8D8B5223836016A6DA9AFDC35E6785E32D57D5E85B4",
       "algorithm": "sha256"
     },
     {
@@ -231,33 +231,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.29.0/pnpm-darwin-arm64.tar.gz",
-      "checksum": "4718BB2908AC21CEAB16ABC4D9D075D9EF4C4998982E95B334846F9386381A52",
+      "id": "github_release/github.com/pnpm/pnpm/v12.30.1/pnpm-darwin-arm64.tar.gz",
+      "checksum": "B122680CD2A0C6278567D03318348D4BC7236F59D51B4E875EE433386A6DF747",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.29.0/pnpm-darwin-x64.tar.gz",
-      "checksum": "432C7CA3B4B4789A176DD5760D881D45DC87FAD1464EED3C838BE2654C95DCB9",
+      "id": "github_release/github.com/pnpm/pnpm/v12.30.1/pnpm-darwin-x64.tar.gz",
+      "checksum": "5B56F33892E5D6434375D93CAB0B010333F169F4379605541867FCAAFB79240C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.29.0/pnpm-linux-arm64-musl.tar.gz",
-      "checksum": "0743D9881B6FB531ED44C0C92FDE9A064E77C0227D9762794E5EFE4A5B7BAD01",
+      "id": "github_release/github.com/pnpm/pnpm/v12.30.1/pnpm-linux-arm64-musl.tar.gz",
+      "checksum": "B9FB727A2D2C80D114A078B6D9AF53B64C789ECED10DD948E632128B173CC95B",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.29.0/pnpm-linux-arm64.tar.gz",
-      "checksum": "62DA1AF9A1F23233C9871B5501CFC5BA380D985F9E584018871314D7359780E2",
+      "id": "github_release/github.com/pnpm/pnpm/v12.30.1/pnpm-linux-arm64.tar.gz",
+      "checksum": "678A1E17B3C7E2C47222B6B0C64E461BAC9AA5A392C093FE86842591A9C48322",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.29.0/pnpm-linux-x64-musl.tar.gz",
-      "checksum": "C996895E2487DC6946336576D188F24AC2ED315759F109BEA0EF529DEEAC3B06",
+      "id": "github_release/github.com/pnpm/pnpm/v12.30.1/pnpm-linux-x64-musl.tar.gz",
+      "checksum": "C59267A416546864AD3A7B9497C3D5B012114A7E944570524B15F71A407BD6FF",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/pnpm/pnpm/v12.29.0/pnpm-linux-x64.tar.gz",
-      "checksum": "A53B536F534D100D1B1D7E7409495910BD52B2014A73156AE1DD463DB8B61EAF",
+      "id": "github_release/github.com/pnpm/pnpm/v12.30.1/pnpm-linux-x64.tar.gz",
+      "checksum": "49BB526FBC273538BE733746D044AC016F20B12C74BF57DD35F5296C433CA2C2",
       "algorithm": "sha256"
     },
     {
@@ -281,23 +281,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-linux-arm64.gz",
-      "checksum": "34FCC5C4FA7BDD2058A2A45A03B6EB9A49B03A93B6D52EC750F99B1516D98D33",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-linux-arm64.gz",
+      "checksum": "E6F441FAC912F570D5ACB20102207D72ED7DD45CE4F14DB6396E1A72EFBBB1E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-linux-x64.gz",
-      "checksum": "7ED56D152C52437397B9FCAA43CF341F49933CECC1CA291843F0D347C6E2CB3A",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-linux-x64.gz",
+      "checksum": "7E2749220BEB2AA6CFDDE777B71539BD6DFBBCAF6AD5ECF5C2FE19EEEABB2C6E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-arm64.gz",
-      "checksum": "5A08B66E5713B0C69691611250B2191D07139647A3C6E39BA85954284B634D2D",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-macos-arm64.gz",
+      "checksum": "81BF1414C73C7256CF30BF4C82A9F962B1AEE49FA610FF540C5459D02FFFBA28",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-x64.gz",
-      "checksum": "FEFE3A26E93D4EF7A16711C18587801D7D96C3DEC3305DB112FE4143CD900D91",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-macos-x64.gz",
+      "checksum": "453BA0FEE336703215130066B346B12912B15146BEDB9FE16D72DBC02B2BDC10",
       "algorithm": "sha256"
     },
     {
@@ -321,23 +321,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.4/bin/darwin/amd64/kubectl",
-      "checksum": "C05CA5243893C412800AAE8F5FBEC76408775BC4DF5BFF20C0D174CC8A51F410",
+      "id": "http/dl.k8s.io/v1.38.0/bin/darwin/amd64/kubectl",
+      "checksum": "6794699814A5BB1F461B8CE06B6C4EDDE128273810D683032BE8A2A752496F68",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.4/bin/darwin/arm64/kubectl",
-      "checksum": "8D1FA50CC2F7D4BCE004A0FD91C3E4D25CB4F8AF4BA72C0CA2F6087C594B4E70",
+      "id": "http/dl.k8s.io/v1.38.0/bin/darwin/arm64/kubectl",
+      "checksum": "6A684D35DF8804A63611144380B918CBCC0874A316F0C41917FBB1C167B2B978",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.4/bin/linux/amd64/kubectl",
-      "checksum": "DBB78632A3CE9F64C5DBE98BF4200D3063EF67F806745CDF95CAF0E1497F4CA8",
+      "id": "http/dl.k8s.io/v1.38.0/bin/linux/amd64/kubectl",
+      "checksum": "1926169E7CC6B4DB41157EA544FB523EF2BF610602D2685839E5628FEA9C6CDD",
       "algorithm": "sha256"
     },
     {
-      "id": "http/dl.k8s.io/v1.37.4/bin/linux/arm64/kubectl",
-      "checksum": "266DA77A984D697E61062C7E37DDFEE81B95804913EA7E564A9188A04784D871",
+      "id": "http/dl.k8s.io/v1.38.0/bin/linux/arm64/kubectl",
+      "checksum": "221B7E17E75568A6B65F8C73E8C2DB5392784C0083328B83E9C80E603817EEE0",
       "algorithm": "sha256"
     },
     {
@@ -361,23 +361,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz",
-      "checksum": "6DE622DE10AD1BD66A25D6D5D9CEF09AAFC9B9985A79E83DFA0D52F0C93BE406",
+      "id": "http/nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz",
+      "checksum": "61736B6519ADCC3142ABA5A7CFFE0763CD750F96B58A27EA4C95F109D9FE6515",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-x64.tar.gz",
-      "checksum": "4CB7BB2D4757F21159359588D340A77DF31C6055AF4948E0891DE910474F7F06",
+      "id": "http/nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-x64.tar.gz",
+      "checksum": "E03BAED9EBDF74D98987BFF133984D3546458ACE517FE6669C6E995FF0C61A32",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.gz",
-      "checksum": "7FEE839B2AC4E5F1ED4CF56C2E484B317E9CA8E06B7829FA10BA465A98251E67",
+      "id": "http/nodejs.org/dist/v26.15.1/node-v26.15.1-linux-arm64.tar.gz",
+      "checksum": "445CBE20F8DD106DABD470C81BCB0F7758684DAC81DC2B68DFFCB8AF6DE927B5",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz",
-      "checksum": "A531F5C08156828506CB0DB029EF0ED4C4411482A2961763BCB1408FF2DBC0C0",
+      "id": "http/nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz",
+      "checksum": "1866B4E5A0116E006CDFFD40C32980429760613406DF18FA5E8900EFD0A662CD",
       "algorithm": "sha256"
     },
     {
@@ -421,18 +421,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/unofficial-builds.nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64-musl.tar.gz",
-      "checksum": "0627D69272F0F6A5E039AB6181886A58FB61C2A4F01F7988C04393551133008C",
+      "id": "http/unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-arm64-musl.tar.gz",
+      "checksum": "27D40F7D5B93EFEDD7AF56FC00EE1E4646FF0A33F6593D627C1C3B1EA6BFD28F",
       "algorithm": "sha256"
     },
     {
-      "id": "http/unofficial-builds.nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64-musl.tar.gz",
-      "checksum": "533401EDA25D4F517D668D1F93BC586ECA1E120CA9D68F966518FD4268CFA352",
+      "id": "http/unofficial-builds.nodejs.org/download/release/v26.15.1/node-v26.15.1-linux-x64-musl.tar.gz",
+      "checksum": "EFEE4F064DCA7445B102877948808658147747DB940A8FA0B786C64C543E37A4",
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.603.0/registry.yaml",
-      "checksum": "9EBB2E02A3AC8B34C765C7EB839D9C69544B6405A77B6A4769888D99FA403BAF",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.607.0/registry.yaml",
+      "checksum": "B8F6F4C568DFA650AC85E0CB543E8428280FAB6373E724784A8DD181A907DF82",
       "algorithm": "sha256"
     }
   ]
