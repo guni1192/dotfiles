@@ -75,7 +75,7 @@ install_aqua_release() {
         chmod +x "$tmp/aqua-installer"
         (
             cd "$tmp"
-            ./aqua-installer -v v2.66.5
+            ./aqua-installer -v v2.66.7
         )
     )
 }
